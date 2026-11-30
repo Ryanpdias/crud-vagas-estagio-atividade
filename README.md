@@ -38,7 +38,7 @@ Escolha **uma** função do `crud.py` (`criar_vaga`, `listar_vagas`,
   no texto do SQL.
 - O que a função devolve e como `app.py` usa esse retorno.
 
-### 4. Encontre o easter egg 🥚
+### 4. Encontre o easter egg 
 
 Durante a aula vimos o CRUD funcionando com dados "bem-comportados".
 Mas o projeto tem uma **regra escondida** que não foi comentada em aula: em
