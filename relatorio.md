@@ -182,7 +182,7 @@ Se o banco recusar os dados, a função não chega a devolver nada. O `execute` 
 
 ---
 
-## 4. O easter egg 🥚
+## 4. O easter egg 
 
 ### Como provoquei
 
